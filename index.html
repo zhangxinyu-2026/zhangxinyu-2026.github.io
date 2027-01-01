@@ -5,248 +5,331 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>张芯语 · 作品集 | 内容运营 · 活动运营 · 达人 BD · 游戏发行</title>
 <meta name="description" content="张芯语的作品集：7 个可在线操作的项目，覆盖内容运营、达人 BD、活动执行、经营复盘、公益台账与游戏创意策略。每个项目都能筛选、排序、自己算一遍。">
-<meta name="theme-color" content="#F4F1E9">
+<meta name="theme-color" content="#1F36FF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="张芯语 · 作品集">
 <meta property="og:description" content="7 个自己动手做的项目：内容运营、达人 BD、经营复盘、公益台账与游戏创意策略。">
 <meta property="og:url" content="https://zhangxinyu-2026.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%273%27 fill=%27%2314161A%27/%3E%3Ctext x=%2716%27 y=%2721.5%27 font-family=%27Georgia,serif%27 font-weight=%27700%27 font-size=%2713%27 fill=%27%23F4F1E9%27 text-anchor=%27middle%27%3EZX%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%23FFD400%27/%3E%3Crect x=%273%27 y=%273%27 width=%2726%27 height=%2726%27 fill=%27%23111111%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27Arial,sans-serif%27 font-weight=%27900%27 font-size=%2714%27 fill=%27%23FFD400%27 text-anchor=%27middle%27%3E%E5%BC%A0%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
-<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Archivo+Black&family=Noto+Sans+SC:wght@400;500;700;900&family=ZCOOL+KuaiLe&display=swap">
 <style>
 :root{
-  --paper:#F4F1E9;
-  --paper-2:#FAF8F2;
-  --card:#FFFDF8;
-  --ink:#14161A;
-  --ink-2:#3C4046;
-  --muted:#6E6C66;
-  --line:#DCD6C7;
-  --line-2:#C7C0AE;
-  --accent:#A6431F;
-  --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
-  --sans:"Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --ink:#111111;
+  --paper:#FFF7E8;
+  --blue:#1F36FF;
+  --yellow:#FFD400;
+  --red:#FF4A33;
+  --pink:#FF79BD;
+  --green:#00C97A;
+  --purple:#6C4BFF;
+  --orange:#FF7A1A;
+  --cyan:#4FE3E8;
+  --lime:#C9F03C;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --hand:"ZCOOL KuaiLe","Noto Sans SC",cursive;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:92px}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
-  radial-gradient(900px 520px at 82% -6%, rgba(166,67,31,.07), transparent 62%),
-  radial-gradient(700px 480px at -4% 32%, rgba(80,96,110,.06), transparent 60%);}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 img{max-width:100%}
-::selection{background:var(--accent);color:#FBF7EF}
-::-webkit-scrollbar{width:10px}
-::-webkit-scrollbar-thumb{background:#CFC8B6;border:3px solid var(--paper);border-radius:6px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+::selection{background:var(--yellow);color:var(--ink)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 44px}
 
 /* ---------- nav ---------- */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:64px;background:rgba(244,241,233,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(20,22,26,.08)}
-.nav .wrap{height:100%;display:flex;align-items:center;gap:24px}
-.brand{display:flex;align-items:center;gap:11px}
-.brand-mark{width:26px;height:26px;border-radius:3px;background:var(--ink);color:var(--paper);font-family:Georgia,serif;font-weight:700;font-size:11px;display:grid;place-items:center;letter-spacing:.02em}
-.brand b{font-family:var(--serif);font-weight:700;font-size:15px;letter-spacing:.06em}
-.brand span{font-size:11px;color:var(--muted);letter-spacing:.14em;margin-left:2px}
-.nav-links{margin-left:auto;display:flex;align-items:center;gap:2px}
-.nav-links a{padding:7px 14px;font-size:12.5px;letter-spacing:.04em;color:var(--ink-2);transition:color .2s}
-.nav-links a:hover{color:var(--accent)}
-.nav-links a.ghost{margin-left:10px;border:1px solid var(--line-2);padding:6px 14px;border-radius:2px;color:var(--ink);transition:.2s}
-.nav-links a.ghost:hover{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;height:64px;background:var(--ink);color:#fff;border-bottom:2.5px solid var(--ink)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{width:34px;height:34px;background:var(--yellow);color:var(--ink);font-weight:900;font-size:17px;display:grid;place-items:center;border:2px solid #fff;transform:rotate(-4deg)}
+.brand b{font-weight:900;font-size:17px;letter-spacing:.04em}
+.brand i{font-style:normal;font-family:var(--hand);font-size:14px;color:var(--yellow);margin-left:2px}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:6px}
+.nav-links a{font-weight:700;font-size:14px;padding:7px 13px;color:#fff;letter-spacing:.04em;transition:color .2s}
+.nav-links a:hover{color:var(--yellow)}
+.nav-links a.ghost{margin-left:10px;background:var(--pink);color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--yellow);padding:7px 16px;font-weight:900;transition:transform .15s,box-shadow .15s}
+.nav-links a.ghost:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--yellow);color:var(--ink)}
 
 /* ---------- hero ---------- */
-.hero{padding:148px 0 78px}
-.hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:72px;align-items:start}
-.eyebrow{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:26px}
-.eyebrow::before{content:"";width:34px;height:1px;background:var(--accent)}
-h1{font-family:var(--serif);font-weight:900;font-size:clamp(60px,8.4vw,108px);line-height:1;letter-spacing:.03em;margin:0 0 22px;color:var(--ink)}
-h1 .en{display:block;font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:.3em;color:var(--muted);margin-top:20px;text-transform:uppercase}
-.thesis{font-family:var(--serif);font-weight:600;font-size:clamp(20px,2.1vw,27px);line-height:1.55;letter-spacing:.02em;margin:0 0 20px;color:var(--ink)}
-.thesis i{font-style:normal;color:var(--accent)}
-.lede{font-size:14.5px;line-height:1.95;color:var(--ink-2);max-width:530px;margin:0 0 24px}
-.lede b{font-weight:600;color:var(--ink)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px 0;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.hero{position:relative;background:var(--blue);color:#fff;overflow:hidden;padding:150px 0 0}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:30px;align-items:center;padding-bottom:86px}
+.sun{position:absolute;z-index:0;width:520px;height:520px;border-radius:50%;background:var(--yellow);right:-120px;top:64px;animation:float 9s ease-in-out infinite}
+.blob{position:absolute;z-index:0;width:330px;height:330px;border-radius:50%;background:var(--pink);right:430px;bottom:-170px}
+.blob2{position:absolute;z-index:0;width:150px;height:150px;background:var(--red);left:-52px;top:172px;transform:rotate(24deg);border-radius:18px}
+.sp{position:absolute;z-index:1;pointer-events:none}
+.sp svg{display:block}
+.sp1{left:47%;top:104px;transform:rotate(12deg);animation:spin 14s linear infinite}
+.sp2{right:36px;bottom:120px;transform:rotate(-8deg)}
+.sp3{left:38px;bottom:160px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+@keyframes spin{to{transform:rotate(372deg)}}
+
+.tag-sticker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:900;font-size:15px;letter-spacing:.06em;padding:7px 15px;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:rotate(-3deg);margin-bottom:26px}
+h1{font-weight:900;font-size:clamp(86px,12.4vw,176px);line-height:.94;letter-spacing:-.01em;margin:0 0 28px;color:#fff}
+.thesis{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:900;font-size:clamp(18px,1.95vw,26px);line-height:1.5;letter-spacing:.02em;padding:7px 20px;border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transform:rotate(-1.3deg);margin:0 0 30px}
+.lede{font-size:16.5px;line-height:1.95;font-weight:500;color:#fff;max-width:540px;margin:0 0 24px}
+.lede b{color:var(--yellow);font-weight:900}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 0;font-weight:700;font-size:13.5px;color:#fff;letter-spacing:.03em}
 .hero-meta span{display:inline-flex;align-items:center}
-.hero-meta span+span::before{content:"";width:3px;height:3px;border-radius:50%;background:var(--line-2);margin:0 12px}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:34px}
-.btn-pri{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);padding:13px 26px;border-radius:2px;font-size:13.5px;font-weight:500;letter-spacing:.08em;transition:background .25s,transform .25s}
-.btn-pri:hover{background:var(--accent)}
-.btn-pri svg{transition:transform .25s}
+.hero-meta span+span::before{content:"✦";color:var(--yellow);margin:0 11px;font-size:11px}
+.cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:15px;letter-spacing:.04em;padding:14px 28px;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:transform .16s,box-shadow .16s}
+.btn-pri{background:var(--yellow);color:var(--ink)}
+.btn-sec{background:#fff;color:var(--ink)}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.btn svg{transition:transform .2s}
 .btn-pri:hover svg{transform:translateY(2px)}
-.btn-txt{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--ink);border-bottom:1px solid var(--line-2);padding-bottom:3px;transition:.2s}
-.btn-txt:hover{color:var(--accent);border-color:var(--accent)}
 
-/* hero index */
-.index{border-top:2px solid var(--ink);padding-top:16px}
-.index-head{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;padding-bottom:10px}
-.index-head b{color:var(--ink);font-weight:500}
-.index ol{list-style:none;margin:0;padding:0}
-.index li{border-top:1px solid var(--line)}
-.index li:first-child{border-top:none}
-.index li a{display:grid;grid-template-columns:34px 1fr auto;align-items:baseline;gap:8px;padding:13px 2px;transition:padding .25s,background .25s}
-.index li .no{font-family:var(--mono);font-size:10.5px;color:var(--accent);letter-spacing:.04em}
-.index li .tt{font-family:var(--serif);font-weight:600;font-size:15px;letter-spacing:.02em;color:var(--ink);transition:color .2s}
-.index li .cat{font-size:11.5px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
-.index li a:hover{padding-left:8px;padding-right:4px;background:rgba(20,22,26,.028)}
-.index li a:hover .tt{color:var(--accent)}
-.index-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:0;padding-top:12px;font-size:11.5px;color:var(--muted);letter-spacing:.04em}
-.index-foot span:last-child{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--accent)}
+/* polaroid collage */
+.collage{position:relative;height:494px}
+.polaroid{position:absolute;background:#fff;border:2.5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:10px 10px 13px;transition:transform .35s cubic-bezier(.22,.61,.36,1)}
+.polaroid img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
+.polaroid figcaption{font-weight:900;font-size:13px;color:var(--ink);padding-top:9px;letter-spacing:.02em;display:flex;justify-content:space-between;gap:10px}
+.polaroid figcaption span{font-weight:700;color:#555}
+.p1{width:390px;right:0;top:0;transform:rotate(4.5deg);z-index:2}
+.p2{width:302px;left:-2px;bottom:-60px;transform:rotate(-6deg);z-index:3}
+.collage:hover .p1{transform:rotate(2deg) translateY(-4px)}
+.collage:hover .p2{transform:rotate(-3deg) translateY(-4px)}
+.tape{position:absolute;width:100px;height:26px;border:2px solid var(--ink);top:-16px;left:50%;margin-left:-50px}
+.p1 .tape{background:var(--yellow);transform:rotate(-4deg)}
+.p2 .tape{background:var(--pink);transform:rotate(5deg)}
 
-/* ---------- stats band ---------- */
-.band{border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
-.band .wrap{display:grid;grid-template-columns:.82fr .82fr .82fr 1.54fr}
-.stat{padding:30px 0 30px 30px;border-left:1px solid var(--line)}
-.stat:first-child{border-left:none;padding-left:0}
-.stat b{display:block;font-family:"Inter",sans-serif;font-weight:300;font-size:46px;line-height:1.05;letter-spacing:-.03em;color:var(--ink)}
-.stat b small{font-family:var(--serif);font-weight:600;font-size:14px;letter-spacing:.04em;color:var(--ink-2);margin-left:6px}
-.stat span{display:block;font-size:12px;color:var(--muted);letter-spacing:.04em;margin-top:8px}
+/* ---------- marquee ---------- */
+.marquee{background:var(--yellow);border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;animation:slide 30s linear infinite;will-change:transform;font-weight:900;font-size:17px;letter-spacing:.04em;color:var(--ink)}
+.marquee-track span{display:inline-block;padding:13px 0}
+.marquee-track b{color:var(--red);font-weight:900;margin:0 18px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- stats ---------- */
+.stats{padding:78px 0 10px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.st{border:2.5px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:26px 24px 24px;transition:transform .18s,box-shadow .18s}
+.st:nth-child(odd){transform:rotate(-1deg)}
+.st:nth-child(even){transform:rotate(1deg)}
+.st:hover{transform:rotate(0) translate(-4px,-4px);box-shadow:12px 12px 0 var(--ink)}
+.st b{display:block;font-family:var(--display);font-weight:400;font-size:58px;line-height:.95;letter-spacing:-.02em}
+.st b small{font-family:var(--sans);font-weight:900;font-size:16px;margin-left:5px;letter-spacing:.02em}
+.st span{display:block;font-weight:700;font-size:13px;margin-top:12px;letter-spacing:.02em}
+.st1{background:var(--yellow)}
+.st2{background:var(--pink)}
+.st3{background:var(--green)}
+.st4{background:var(--cyan)}
 
 /* ---------- sections ---------- */
-section.blk{padding-top:112px}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:48px;padding-bottom:22px;border-bottom:1px solid var(--line-2)}
-.sec-k{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
-.sec-k em{font-style:normal;color:var(--ink)}
-.sec-k::after{content:"";width:26px;height:1px;background:var(--line-2)}
-.sec-head h2{font-family:var(--serif);font-weight:700;font-size:36px;letter-spacing:.04em;line-height:1.2;margin:0}
-.sec-head p{margin:0;font-size:12.5px;line-height:1.9;color:var(--muted);max-width:350px;text-align:right;letter-spacing:.02em}
+section.blk{padding-top:118px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:36px;margin-bottom:46px}
+.kicker{display:inline-block;font-family:var(--hand);font-size:21px;color:var(--red);margin-bottom:12px;padding-left:4px;transform:rotate(-2deg)}
+.sec-head h2{font-weight:900;font-size:clamp(46px,5.4vw,78px);line-height:1.02;letter-spacing:-.01em;margin:0}
+.sec-head h2 mark{background:var(--yellow);color:var(--ink);padding:0 10px}
+.sec-head p{margin:0 0 8px;max-width:360px;font-size:15px;line-height:1.85;font-weight:500;color:#333;text-align:right}
+.badge{display:inline-block;background:var(--pink);border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);font-weight:900;font-size:14px;padding:8px 15px;transform:rotate(3deg);white-space:nowrap}
 
-/* figure mat */
-.figure{margin:0;background:var(--card);padding:9px;border:1px solid rgba(20,22,26,.14);border-radius:4px;box-shadow:0 1px 0 rgba(20,22,26,.04),0 36px 64px -42px rgba(20,22,26,.55);overflow:hidden;transition:transform .5s cubic-bezier(.22,.61,.36,1),box-shadow .5s}
-.figure img{display:block;width:100%;height:auto;border-radius:2px;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
-.work:hover .figure{transform:translateY(-4px);box-shadow:0 1px 0 rgba(20,22,26,.04),0 46px 76px -42px rgba(20,22,26,.6)}
-.work:hover .figure img{transform:scale(1.02)}
+/* ---------- work cards ---------- */
+.work{display:block;position:relative;border:2.5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transition:transform .2s cubic-bezier(.22,.61,.36,1),box-shadow .2s}
+.work:hover{transform:translate(-5px,-5px);box-shadow:15px 15px 0 var(--ink)}
+.wnum{font-family:var(--display);font-weight:400;line-height:.85;letter-spacing:-.02em}
+.wtags{font-weight:900;font-size:13.5px;letter-spacing:.04em;line-height:1.7}
+.wtags b{opacity:.45;font-weight:900;margin:0 7px}
+.work h3{font-weight:900;line-height:1.22;letter-spacing:.01em;margin:0}
+.work p.desc{margin:0;font-weight:500}
+.cta-b{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:#fff;font-weight:900;font-size:14.5px;letter-spacing:.05em;padding:12px 22px;transition:background .2s,color .2s}
+.cta-b svg{transition:transform .22s}
+.work:hover .cta-b{background:#fff;color:var(--ink)}
+.work:hover .cta-b svg{transform:translateX(4px)}
+.pol-fig{margin:0;background:#fff;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:8px;transition:transform .35s cubic-bezier(.22,.61,.36,1)}
+.pol-fig img{display:block;width:100%;height:auto;border:2px solid var(--ink)}
 
 /* feature */
-.work{display:block}
-.work-feature{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
-.wno{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--accent)}
-.wno::after{content:"";flex:1;height:1px;background:var(--line)}
-.tags{margin:12px 0 14px;font-size:12px;letter-spacing:.06em;color:var(--ink-2)}
-.tags i{font-style:normal;color:var(--line-2);margin:0 7px}
-.tags em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.02em}
-.work h3{font-family:var(--serif);font-weight:700;letter-spacing:.02em;line-height:1.32;margin:0}
-.work-feature h3{font-size:34px;margin-bottom:16px}
-.work p.desc{color:var(--ink-2);margin:0}
-.work-feature p.desc{font-size:14.5px;line-height:1.95;margin-bottom:24px}
-.metrics{display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;margin-bottom:24px}
-.metric{flex:1;padding-left:18px;border-left:1px solid var(--line);min-width:0}
-.metric:first-child{border-left:none;padding-left:0}
-.metric b{display:block;font-family:"Inter",sans-serif;font-weight:500;font-size:21px;line-height:1.25;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
-.metric span{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;letter-spacing:.02em}
-.cta-link{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:4px;transition:color .2s,border-color .2s}
-.cta-link svg{transition:transform .25s}
-.work:hover .cta-link{color:var(--accent);border-color:var(--accent)}
-.work:hover .cta-link svg{transform:translateX(4px)}
+.f01{background:var(--red);color:var(--ink)}
+.f01 .inner{display:grid;grid-template-columns:1fr 1.04fr;gap:46px;align-items:center;padding:46px}
+.f01 .wnum{font-size:112px;margin-bottom:8px}
+.f01 .wtags{margin-bottom:10px}
+.f01 h3{font-size:clamp(30px,3.1vw,44px);margin-bottom:16px}
+.f01 p.desc{font-size:16px;line-height:1.88;max-width:520px}
+.mrow{display:flex;flex-wrap:wrap;border-top:2.5px solid var(--ink);margin-top:24px;padding-top:18px}
+.mrow .m{flex:1;min-width:110px;padding-left:16px;border-left:2.5px solid var(--ink)}
+.mrow .m:first-child{border-left:none;padding-left:0}
+.mrow b{display:block;font-family:var(--display);font-weight:400;font-size:25px;line-height:1.15;letter-spacing:-.01em;white-space:nowrap}
+.mrow span{display:block;font-weight:700;font-size:12px;margin-top:5px}
+.f01 .cta-b{margin-top:26px}
+.f01 .pol-fig{transform:rotate(2deg)}
+.f01:hover .pol-fig{transform:rotate(0)}
 
-/* two-up */
-.work-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:92px}
-.work-grid .figure{aspect-ratio:16/10}
-.work-grid .figure img{height:100%;object-fit:cover;object-position:left top}
-.work-grid .wbody{padding-top:24px}
-.work-grid h3{font-size:23px;margin-bottom:10px}
-.work-grid p.desc{font-size:13.5px;line-height:1.9;margin-bottom:18px}
-.work-grid .metrics{padding:12px 0;margin-bottom:18px}
-.work-grid .metric{padding-left:14px}
-.work-grid .metric b{font-size:17px}
-.work-grid .metric span{font-size:11px}
+/* medium cards 02 03 */
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:38px;margin-top:46px}
+.wcard{padding:30px 30px 32px}
+.wcard .pol-fig{margin-bottom:24px;transform:rotate(-1.4deg)}
+.wcard:nth-child(even) .pol-fig{transform:rotate(1.6deg)}
+.wcard:hover .pol-fig{transform:rotate(0)}
+.wcard .wnum{font-size:56px}
+.wcard .wtags{margin:2px 0 8px}
+.wcard h3{font-size:28px;margin-bottom:12px}
+.wcard p.desc{font-size:14.5px;line-height:1.85}
+.wcard .mrow{padding-top:14px;margin-top:18px}
+.wcard .mrow b{font-size:21px}
+.wcard .cta-b{margin-top:22px;padding:10px 20px;font-size:13.5px}
+.c02{background:var(--blue);color:#fff}
+.c03{background:var(--yellow);color:var(--ink)}
 
-/* list rows */
-.work-list{margin-top:76px;border-top:1.5px solid var(--ink)}
-.work-row{display:grid;grid-template-columns:46px 210px 1fr 30px;gap:30px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}
-.work-row:hover{background:rgba(20,22,26,.028)}
-.work-row .wmain{min-width:0}
-.work-row .tags{margin:0 0 8px}
-.work-row h3{font-size:19px;margin-bottom:8px;transition:color .2s}
-.work-row:hover h3{color:var(--accent)}
-.work-row p.desc{font-size:13px;line-height:1.85}
-.work-row .rinline{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:11.5px;color:var(--muted)}
-.work-row .rinline b{font-family:"Inter",sans-serif;font-weight:500;font-size:14px;color:var(--ink);letter-spacing:-.01em;margin-right:4px}
-.work-row .go{font-family:var(--serif);font-size:20px;color:var(--muted);justify-self:end;transition:transform .25s,color .2s}
-.work-row:hover .go{color:var(--accent);transform:translate(3px,-3px)}
-.work-row .figure{padding:6px;box-shadow:0 24px 44px -34px rgba(20,22,26,.55)}
-.work-row .figure img{aspect-ratio:16/10;object-fit:cover;object-position:left top}
+/* small cards 04-07 */
+.wlist{display:grid;grid-template-columns:1fr 1fr;gap:38px;margin-top:46px}
+.wsm{padding:26px}
+.wsm .top{display:grid;grid-template-columns:190px 1fr;gap:22px;align-items:start}
+.wsm .pol-fig{padding:6px;box-shadow:4px 4px 0 var(--ink);transform:rotate(-2deg)}
+.wsm:nth-child(even) .pol-fig{transform:rotate(2deg)}
+.wsm:hover .pol-fig{transform:rotate(0)}
+.wsm .wnum{font-size:40px;line-height:.9}
+.wsm .wtags{font-size:12.5px;margin:2px 0 6px}
+.wsm h3{font-size:21px;margin-bottom:8px}
+.wsm p.desc{font-size:13.5px;line-height:1.82}
+.wsm .rinline{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:16px;padding-top:14px;border-top:2.5px solid var(--ink);font-weight:700;font-size:12px}
+.wsm .rinline b{font-family:var(--display);font-weight:400;font-size:16px;letter-spacing:0;margin-right:4px}
+.wsm .go{position:absolute;right:22px;top:24px;font-weight:900;font-size:22px;transition:transform .25s}
+.wsm:hover .go{transform:translate(4px,-4px)}
+.c04{background:var(--pink);color:var(--ink)}
+.c05{background:var(--green);color:var(--ink)}
+.c06{background:var(--purple);color:#fff}
+.c07{background:var(--orange);color:var(--ink)}
+.c06 .rinline,.c06 .go{border-color:#fff}
 
 /* ---------- methods ---------- */
-.mgrid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,auto);grid-auto-flow:column;column-gap:72px}
-.m-item{display:grid;grid-template-columns:42px 1fr;gap:6px;padding:21px 0;border-top:1px solid var(--line)}
-.m-item .mno{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.04em;padding-top:4px}
-.m-item h4{margin:0 0 5px;font-size:15.5px;font-weight:600;letter-spacing:.02em;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.m-item h4 em{font-style:normal;font-family:var(--mono);font-weight:400;font-size:9.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
-.m-item p{margin:0;font-size:12.5px;line-height:1.85;color:var(--muted)}
+.methods{background:var(--ink);color:#fff;margin-top:118px;padding:104px 0 116px;position:relative;overflow:hidden}
+.methods .sec-head{margin-bottom:52px}
+.methods .sec-head h2{color:#fff}
+.methods .sec-head h2 mark{background:var(--pink);color:var(--ink)}
+.methods .kicker{color:var(--yellow)}
+.methods .sec-head p{color:#C9C9C9}
+.methods .badge{background:var(--yellow);color:var(--ink);box-shadow:5px 5px 0 #fff}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.mtile{border:2.5px solid var(--ink);box-shadow:6px 6px 0 #fff;padding:20px 18px 20px;color:var(--ink);display:flex;flex-direction:column;min-height:188px;transition:transform .18s,box-shadow .18s}
+.mtile:hover{transform:translate(-4px,-4px);box-shadow:10px 10px 0 #fff}
+.mtile .mno{font-family:var(--display);font-weight:400;font-size:34px;line-height:1;letter-spacing:-.01em}
+.mtile h4{margin:12px 0 7px;font-size:17px;font-weight:900;line-height:1.35;letter-spacing:.01em}
+.mtile p{margin:0;font-size:12.5px;line-height:1.75;font-weight:500}
+.mtile:nth-child(1){background:var(--yellow)}
+.mtile:nth-child(2){background:var(--pink)}
+.mtile:nth-child(3){background:var(--cyan)}
+.mtile:nth-child(4){background:var(--lime)}
+.mtile:nth-child(5){background:var(--orange)}
+.mtile:nth-child(6){background:#CBB8FF}
+.mtile:nth-child(7){background:var(--green)}
+.mtile:nth-child(8){background:#FF6B5E}
+.mtile:nth-child(9){background:#8FD3FF}
+.mtile:nth-child(10){background:#FFC2E2}
+.mtile:nth-child(11){background:#FFE45C}
+.mtile:nth-child(12){background:#9DF2B8}
 
 /* ---------- about ---------- */
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:88px;align-items:start}
-.about-txt p{margin:0 0 18px;font-size:14.5px;line-height:2.05;color:var(--ink-2)}
-.about-txt p:first-child{font-family:var(--serif);font-size:20px;line-height:1.9;color:var(--ink);font-weight:500;margin-bottom:26px}
-.about-txt p:last-child{margin-bottom:0}
-.contact{border-top:2px solid var(--ink)}
-.contact dl{margin:0}
-.crow{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 2px;border-bottom:1px solid var(--line)}
-.crow dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
-.crow dd{margin:0;font-size:13.5px;color:var(--ink);text-align:right;letter-spacing:.02em}
-.crow dd a{border-bottom:1px solid transparent;transition:.2s}
-.crow dd a:hover{color:var(--accent);border-color:var(--accent)}
+.about{background:var(--orange);border-top:2.5px solid var(--ink);margin-top:0;padding:100px 0 104px}
+.about .inner{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+.about .kicker{color:#fff}
+.about h2{font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1.05;margin:0 0 30px}
+.about h2 mark{background:var(--ink);color:var(--yellow);padding:0 12px}
+.about-txt p{margin:0 0 18px;font-size:16px;line-height:2;font-weight:500;color:var(--ink)}
+.about-txt p.lead{font-size:23px;line-height:1.78;font-weight:900;margin-bottom:24px}
+.talk{display:inline-block;margin-top:10px;font-family:var(--hand);font-size:24px;color:#fff;transform:rotate(-2deg)}
+.contact{background:var(--ink);color:#fff;border:2.5px solid var(--ink);box-shadow:9px 9px 0 #fff;padding:30px 30px 12px}
+.contact h3{margin:0 0 6px;font-size:21px;font-weight:900;color:var(--yellow);letter-spacing:.03em}
+.crow{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:14px 0;border-bottom:1.5px dashed rgba(255,255,255,.35)}
+.crow:last-child{border-bottom:none}
+.crow span{font-weight:700;font-size:12.5px;color:var(--yellow);letter-spacing:.06em;white-space:nowrap}
+.crow b,.crow a{font-weight:700;font-size:15px;color:#fff;text-align:right;letter-spacing:.02em}
+.crow a{transition:color .2s}
+.crow a:hover{color:var(--pink)}
 
 /* ---------- footer ---------- */
-footer{margin-top:120px;border-top:1.5px solid var(--ink);padding:30px 0 52px}
+footer{background:var(--ink);color:#A9A9A9;padding:36px 0 58px}
 footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:flex-start}
-.fnote{max-width:760px;font-size:11.5px;line-height:2;color:var(--muted);letter-spacing:.02em}
-.fnote b{color:var(--ink-2);font-weight:600}
-.fcopy{font-size:11.5px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
-.fcopy b{display:block;font-family:var(--serif);font-weight:600;font-size:14px;color:var(--ink);letter-spacing:.08em;margin-bottom:4px}
+.fnote{max-width:760px;font-size:11.5px;line-height:2;letter-spacing:.02em}
+.fnote b{color:#fff;font-weight:700}
+.fcopy{font-size:12px;white-space:nowrap;text-align:right;line-height:1.9}
+.fcopy b{display:block;font-weight:900;font-size:17px;color:var(--yellow);letter-spacing:.06em}
 
 /* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
 .reveal.in{opacity:1;transform:none}
+.st.reveal:nth-child(odd).in{transform:rotate(-1deg)}
+.st.reveal:nth-child(even).in{transform:rotate(1deg)}
+.st.reveal.in:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--ink)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .reveal{opacity:1;transform:none;transition:none}
-  .figure,.figure img,.work,.cta-link svg{transition:none}
+  .sun,.sp1,.marquee-track{animation:none}
+  .work,.btn,.pol-fig,.polaroid,.st{transition:none}
 }
 
 /* ---------- responsive ---------- */
-@media (max-width:1040px){
+@media (max-width:1080px){
   .hero .wrap{grid-template-columns:1fr;gap:56px}
-  .index{max-width:640px}
-  .work-feature{grid-template-columns:1fr;gap:36px}
-  .work-grid{gap:32px}
-  .about{grid-template-columns:1fr;gap:56px}
-  .contact{max-width:560px}
+  .collage{height:440px;max-width:560px}
+  .sun{width:360px;height:360px;right:-110px;top:auto;bottom:90px}
+  .blob{right:auto;left:-120px;bottom:-160px}
+  .f01 .inner{grid-template-columns:1fr;gap:34px}
+  .f01 .pol-fig{transform:rotate(-1.5deg)}
+  .f01:hover .pol-fig{transform:rotate(0)}
+  .mgrid{grid-template-columns:repeat(3,1fr)}
+  .about .inner{grid-template-columns:1fr;gap:48px}
+  .contact{max-width:620px}
   .sec-head p{display:none}
 }
-@media (max-width:820px){
-  .wrap{padding:0 24px}
+@media (max-width:860px){
+  .wrap{padding:0 22px}
   .nav-links a:not(.ghost){display:none}
-  .hero{padding:120px 0 60px}
-  .band .wrap{grid-template-columns:1fr 1fr}
-  .stat{padding:22px 0 22px 20px}
-  .stat:nth-child(3){border-left:none;padding-left:0}
-  .stat:nth-child(4){grid-column:1/-1;border-left:none;padding-left:0;border-top:1px solid var(--line)}
-  .stat b{font-size:36px}
-  section.blk{padding-top:84px}
-  .sec-head h2{font-size:30px}
-  .work-grid{grid-template-columns:1fr;margin-top:64px}
-  .work-list{margin-top:56px}
-  .work-row{grid-template-columns:1fr;gap:16px;padding:26px 0}
-  .work-row .wno{display:none}
-  .work-row .go{display:none}
-  .work-row .figure{max-width:100%}
-  .work-feature h3{font-size:27px}
-  .mgrid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
-  .about-txt p:first-child{font-size:18px}
-  footer .wrap{flex-direction:column;gap:22px}
-  .metric b{font-size:18px}
+  .hero{padding-top:118px}
+  .hero .wrap{padding-bottom:64px}
+  .collage{height:398px;margin-top:6px}
+  .p1{width:70%;right:6px}
+  .p2{width:59%;left:0;bottom:-30px}
+  .polaroid{padding:8px 8px 10px}
+  .polaroid figcaption{font-size:11px;padding-top:6px}
+  .sun{width:300px;height:300px;right:-110px;bottom:110px}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .st b{font-size:46px}
+  section.blk{padding-top:86px}
+  .wgrid,.wlist{grid-template-columns:1fr;gap:30px}
+  .wsm .top{grid-template-columns:150px 1fr;gap:16px}
+  .mgrid{grid-template-columns:1fr 1fr;gap:18px}
+  .methods{padding:80px 0 88px;margin-top:86px}
+  .about{padding:78px 0 82px}
+  .about-txt p.lead{font-size:19px}
+  .f01 .inner{padding:28px 22px}
+  .f01 .wnum{font-size:76px}
+  .f01 h3{font-size:27px}
+  .wcard{padding:24px 22px 26px}
+  footer .wrap{flex-direction:column;gap:20px}
+  .fcopy{text-align:left}
+  .sp1{left:auto;right:22px;top:96px}
+  .sp3{display:none}
+}
+@media (max-width:560px){
+  .mgrid{grid-template-columns:1fr}
+  .wsm .top{grid-template-columns:1fr;gap:14px}
+  .wsm .pol-fig{max-width:100%}
+  .wsm .go{display:none}
+  .mrow .m{padding-left:9px;min-width:0}
+  .mrow b{font-size:19px}
+  .mrow span{font-size:11px}
+  .contact{padding:22px 20px 8px}
+  .crow{flex-direction:column;gap:2px}
+  .crow b,.crow a{text-align:left}
+  .hero-meta{font-size:12.5px}
+  .hero-meta span+span::before{margin:0 7px}
 }
 
 /* ---------- print ---------- */
 @media print{
-  .nav,.hero .cta{display:none}
+  .nav,.hero .cta,.marquee,.collage,.sp,.sun,.blob,.blob2{display:none}
   body{background:#fff}
-  body::before{display:none}
   .reveal{opacity:1;transform:none}
-  section.blk{padding-top:40px}
-  .figure{box-shadow:none}
+  .hero{background:#fff;color:#000;padding-top:40px}
+  h1,.lede,.hero-meta{color:#000}
+  .thesis{box-shadow:none}
+  .work,.st,.mtile,.pol-fig,.contact{box-shadow:none}
+  .methods{background:#fff;color:#000}
+  .methods .sec-head h2{color:#000}
 }
 </style>
 </head>
@@ -255,8 +338,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:fle
 <nav class="nav" aria-label="主导航">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="回到顶部">
-      <span class="brand-mark" aria-hidden="true">ZX</span>
-      <b>张芯语</b><span>作品集</span>
+      <span class="brand-mark" aria-hidden="true">张</span>
+      <b>张芯语</b><i>作品集</i>
     </a>
     <div class="nav-links">
       <a href="#projects">项目</a>
@@ -268,46 +351,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:fle
 </nav>
 
 <header class="hero" id="top">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="blob" aria-hidden="true"></div>
+  <div class="blob2" aria-hidden="true"></div>
+  <div class="sp sp1" aria-hidden="true">
+    <svg width="56" height="56" viewBox="0 0 56 56" fill="none"><path d="M28 0c2.6 15.2 10.8 23.4 26 26-15.2 2.6-23.4 10.8-26 26-2.6-15.2-10.8-23.4-26-26C17.2 23.4 25.4 15.2 28 0Z" fill="#FF79BD" stroke="#111" stroke-width="2.5"/></svg>
+  </div>
+  <div class="sp sp2" aria-hidden="true">
+    <svg width="74" height="74" viewBox="0 0 56 56" fill="none"><path d="M28 0c2.6 15.2 10.8 23.4 26 26-15.2 2.6-23.4 10.8-26 26-2.6-15.2-10.8-23.4-26-26C17.2 23.4 25.4 15.2 28 0Z" fill="#FFD400" stroke="#111" stroke-width="2.5"/></svg>
+  </div>
+  <div class="sp sp3" aria-hidden="true">
+    <svg width="46" height="46" viewBox="0 0 56 56" fill="none"><path d="M28 0c2.6 15.2 10.8 23.4 26 26-15.2 2.6-23.4 10.8-26 26-2.6-15.2-10.8-23.4-26-26C17.2 23.4 25.4 15.2 28 0Z" fill="#fff" stroke="#111" stroke-width="2.5"/></svg>
+  </div>
+
   <div class="wrap">
     <div>
-      <div class="eyebrow">Portfolio · 2024 — 2026</div>
-      <h1>张芯语<span class="en">Zhang Xinyu</span></h1>
-      <p class="thesis">把过程拆成字段，把结果讲成数字<i>。</i></p>
-      <p class="lede">7 个自己动手做的项目，从内容运营、达人 BD、活动执行，到经营复盘、公益台账与游戏创意策略。每个项目都是一个能操作的分析网页：<b>能筛选、能排序、能自己算一遍</b>。</p>
+      <div class="tag-sticker">作品集 · 2024—2026</div>
+      <h1>张芯语</h1>
+      <div class="thesis">把过程拆成字段，把结果讲成数字。</div>
+      <p class="lede">7 个自己动手做的项目，从内容运营、达人 BD、活动执行，到经营复盘、公益台账与游戏创意策略。每个项目都是一个能操作的分析网页：<b>能筛选、能排序、能自己算一遍。</b></p>
       <div class="hero-meta">
         <span>东北师范大学 · 思想政治教育 2024 级（2028 届）</span>
         <span>吉林 · 长春</span>
       </div>
       <div class="cta">
-        <a class="btn-pri" href="#projects">查看项目
-          <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v9M3 8l4 4 4-4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+        <a class="btn btn-pri" href="#projects">看看项目
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2v9M3 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
         </a>
-        <a class="btn-txt" href="https://github.com/zhangxinyu-2026" target="_blank" rel="noopener">GitHub 源码 ↗</a>
+        <a class="btn btn-sec" href="https://github.com/zhangxinyu-2026" target="_blank" rel="noopener">GitHub 源码 ↗</a>
       </div>
     </div>
 
-    <aside class="index" aria-label="项目目录">
-      <div class="index-head"><b>目录 INDEX</b><span>7 Projects</span></div>
-      <ol>
-        <li><a href="https://zhangxinyu-2026.github.io/lilith-creative-lab/" target="_blank" rel="noopener"><span class="no">01</span><span class="tt">莉莉丝 SLG 创意实验室</span><span class="cat">创意策略</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/lilith-intern-review/" target="_blank" rel="noopener"><span class="no">02</span><span class="tt">莉莉丝 42 个实习岗位数据看板</span><span class="cat">招聘数据</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/tiktok-3c-creator-lab/" target="_blank" rel="noopener"><span class="no">03</span><span class="tt">TikTok 3C 达人营销数据分析</span><span class="cat">达人 BD</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/xhs-funnel-review/" target="_blank" rel="noopener"><span class="no">04</span><span class="tt">小红书内容与私信转化复盘</span><span class="cat">内容运营</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/summer-stall-review/" target="_blank" rel="noopener"><span class="no">05</span><span class="tt">暑期摆摊 30 天经营复盘</span><span class="cat">电商运营</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/memory-package-screening/" target="_blank" rel="noopener"><span class="no">06</span><span class="tt">「记忆包裹」社区认知筛查台账</span><span class="cat">公益项目</span></a></li>
-        <li><a href="https://zhangxinyu-2026.github.io/youth-ledger-review/" target="_blank" rel="noopener"><span class="no">07</span><span class="tt">县域青年活动报名审核台账</span><span class="cat">政务实习</span></a></li>
-      </ol>
-      <div class="index-foot"><span>点击任一项目可直接打开</span><span>ALL LIVE</span></div>
-    </aside>
+    <div class="collage" aria-hidden="true">
+      <figure class="polaroid p1">
+        <span class="tape"></span>
+        <img src="assets/lilith-creative.png" alt="">
+        <figcaption>莉莉丝 SLG 创意实验室<span>2026.12</span></figcaption>
+      </figure>
+      <figure class="polaroid p2">
+        <span class="tape"></span>
+        <img src="assets/tiktok.png" alt="">
+        <figcaption>TikTok 3C 达人分析<span>2026.12</span></figcaption>
+      </figure>
+    </div>
   </div>
 </header>
 
-<div class="band">
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>点开每个项目都能自己筛<b>✦</b>7 个项目全部可在线操作<b>✦</b>数据不是做表，是用来做判断<b>✦</b>内容运营 · 活动运营 · 达人 BD · 游戏发行<b>✦</b>点开每个项目都能自己筛<b>✦</b>7 个项目全部可在线操作<b>✦</b>数据不是做表，是用来做判断<b>✦</b>内容运营 · 活动运营 · 达人 BD · 游戏发行<b>✦</b></span>
+    <span>点开每个项目都能自己筛<b>✦</b>7 个项目全部可在线操作<b>✦</b>数据不是做表，是用来做判断<b>✦</b>内容运营 · 活动运营 · 达人 BD · 游戏发行<b>✦</b>点开每个项目都能自己筛<b>✦</b>7 个项目全部可在线操作<b>✦</b>数据不是做表，是用来做判断<b>✦</b>内容运营 · 活动运营 · 达人 BD · 游戏发行<b>✦</b></span>
+  </div>
+</div>
+
+<div class="stats">
   <div class="wrap">
-    <div class="stat"><b>7<small>个</small></b><span>独立项目，均可在线操作</span></div>
-    <div class="stat"><b>12<small>种</small></b><span>可交互的分析方法</span></div>
-    <div class="stat"><b>200<small>+ 行</small></b><span>可筛选的明细记录</span></div>
-    <div class="stat"><b>7<small>类</small></b><span>真实场景：招聘 / 营销 / 内容 / 经营 / 公益 / 政务 / 创意</span></div>
+    <div class="st st1 reveal"><b>7<small>个</small></b><span>独立项目，都能在线操作</span></div>
+    <div class="st st2 reveal"><b>12<small>种</small></b><span>可交互的分析方法</span></div>
+    <div class="st st3 reveal"><b>200<small>+ 行</small></b><span>可筛选的明细记录</span></div>
+    <div class="st st4 reveal"><b>7<small>类</small></b><span>真实场景：招聘 / 营销 / 内容 / 经营 / 公益 / 政务 / 创意</span></div>
   </div>
 </div>
 
@@ -315,187 +417,176 @@ footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:fle
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
-        <div class="sec-k"><em>01</em> Projects</div>
-        <h2>精选项目</h2>
+        <div class="kicker">往下看，都点得开 ↓</div>
+        <h2><mark>精选项目</mark></h2>
       </div>
       <p>每个项目都是独立网页：顶栏切换视图，表格可排序筛选，图表随数据联动。点开任何一个，都可以像用 BI 工具一样自己操作。</p>
     </div>
 
-    <!-- 01 feature -->
-    <a class="work work-feature reveal" href="https://zhangxinyu-2026.github.io/lilith-creative-lab/" target="_blank" rel="noopener">
-      <figure class="figure"><img src="assets/lilith-creative.png" alt="莉莉丝 SLG 创意实验室：一条 UGC 素材的 30 秒拆解与迁移" loading="lazy"></figure>
-      <div class="wbody">
-        <div class="wno">01 / FEATURED</div>
-        <div class="tags">创意策略<i>·</i>游戏发行<i>·</i><em>2026.12</em></div>
-        <h3>莉莉丝 SLG 创意实验室</h3>
-        <p class="desc">拆解一条 617.5K 播放的 Whiteout Survival TikTok UGC 素材，逐秒拆钩子、证据、爽点与 CTA；把拆解做成可拖权重的 6 维评分卡、4 条 hook 的 A/B 测试台，再迁移成《万国觉醒》30 秒分镜脚本。附 AppGrowing 297 条样本的品类趋势。</p>
-        <div class="metrics">
-          <div class="metric"><b>617.5K</b><span>样片公开播放</span></div>
-          <div class="metric"><b>4 条</b><span>hook A/B 测试</span></div>
-          <div class="metric"><b>30 秒</b><span>《万国觉醒》脚本</span></div>
+    <!-- 01 -->
+    <a class="work f01 reveal" href="https://zhangxinyu-2026.github.io/lilith-creative-lab/" target="_blank" rel="noopener">
+      <div class="inner">
+        <div>
+          <div class="wnum">01</div>
+          <div class="wtags">创意策略<b>✦</b>游戏发行<b>✦</b>2026.12</div>
+          <h3>莉莉丝 SLG 创意实验室</h3>
+          <p class="desc">拆解一条 617.5K 播放的 Whiteout Survival TikTok UGC 素材，逐秒拆钩子、证据、爽点与 CTA；把拆解做成可拖权重的 6 维评分卡、4 条 hook 的 A/B 测试台，再迁移成《万国觉醒》30 秒分镜脚本。附 AppGrowing 297 条样本的品类趋势。</p>
+          <div class="mrow">
+            <div class="m"><b>617.5K</b><span>样片公开播放</span></div>
+            <div class="m"><b>4 条</b><span>hook A/B 测试</span></div>
+            <div class="m"><b>30 秒</b><span>《万国觉醒》脚本</span></div>
+          </div>
+          <span class="cta-b">打开项目
+            <svg width="15" height="15" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+          </span>
         </div>
-        <span class="cta-link">打开项目
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
-        </span>
+        <figure class="pol-fig"><img src="assets/lilith-creative.png" alt="莉莉丝 SLG 创意实验室：一条 UGC 素材的 30 秒拆解与迁移" loading="lazy"></figure>
       </div>
     </a>
 
     <!-- 02 & 03 -->
-    <div class="work-grid">
-      <a class="work reveal" href="https://zhangxinyu-2026.github.io/lilith-intern-review/" target="_blank" rel="noopener">
-        <figure class="figure"><img src="assets/lilith.png" alt="莉莉丝 42 个实习岗位数据看板总览" loading="lazy"></figure>
-        <div class="wbody">
-          <div class="wno">02</div>
-          <div class="tags">游戏发行<i>·</i>招聘数据<i>·</i><em>2026.12</em></div>
-          <h3>莉莉丝 42 个实习岗位数据看板</h3>
-          <p class="desc">抓取莉莉丝招聘官网 5 页列表共 42 条在招实习岗，逐条拆城市、职能、届别、发布时间与 JD 关键词；再按 2028 届 / 上海 / 内容-数据背景做规则匹配：3 个主投、3 个可试、3 个需补技能，17 个 27 届限定直接排除。四个视图可自己筛选、展开 JD。</p>
-          <div class="metrics">
-            <div class="metric"><b>42</b><span>在招实习岗</span></div>
-            <div class="metric"><b>13</b><span>28 届可投</span></div>
-            <div class="metric"><b>17</b><span>27 届限定</span></div>
-          </div>
-          <span class="cta-link">打开项目
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
-          </span>
+    <div class="wgrid">
+      <a class="work wcard c02 reveal" href="https://zhangxinyu-2026.github.io/lilith-intern-review/" target="_blank" rel="noopener">
+        <figure class="pol-fig"><img src="assets/lilith.png" alt="莉莉丝 42 个实习岗位数据看板总览" loading="lazy"></figure>
+        <div class="wnum">02</div>
+        <div class="wtags">游戏发行<b>✦</b>招聘数据<b>✦</b>2026.12</div>
+        <h3>莉莉丝 42 个实习岗位数据看板</h3>
+        <p class="desc">抓取莉莉丝招聘官网 5 页列表共 42 条在招实习岗，逐条拆城市、职能、届别、发布时间与 JD 关键词；再按 2028 届 / 上海 / 内容-数据背景做规则匹配：3 个主投、3 个可试、3 个需补技能，17 个 27 届限定直接排除。四个视图可自己筛选、展开 JD。</p>
+        <div class="mrow">
+          <div class="m"><b>42</b><span>在招实习岗</span></div>
+          <div class="m"><b>13</b><span>28 届可投</span></div>
+          <div class="m"><b>17</b><span>27 届限定</span></div>
         </div>
+        <span class="cta-b">打开项目
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        </span>
       </a>
 
-      <a class="work reveal" href="https://zhangxinyu-2026.github.io/tiktok-3c-creator-lab/" target="_blank" rel="noopener">
-        <figure class="figure"><img src="assets/tiktok.png" alt="TikTok 3C 达人营销数据分析总览" loading="lazy"></figure>
-        <div class="wbody">
-          <div class="wno">03</div>
-          <div class="tags">达人 BD<i>·</i>海外社媒<i>·</i><em>2026.12</em></div>
-          <h3>TikTok 3C 达人营销数据分析</h3>
-          <p class="desc">以 Anker 为案例，把 30 位 3C 达人拆成粉丝量、互动率、受众地区与优先级四个维度，找出「小号高互动」的机会达人；附 6 个视图：总览、达人明细、数据透视表、VLOOKUP 查询器、案例拆解与达人合作 SOP。</p>
-          <div class="metrics">
-            <div class="metric"><b>30</b><span>达人样本</span></div>
-            <div class="metric"><b>43%</b><span>高优先级占比</span></div>
-            <div class="metric"><b>4.8%</b><span>非品牌号均互动率</span></div>
-          </div>
-          <span class="cta-link">打开项目
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
-          </span>
+      <a class="work wcard c03 reveal" href="https://zhangxinyu-2026.github.io/tiktok-3c-creator-lab/" target="_blank" rel="noopener">
+        <figure class="pol-fig"><img src="assets/tiktok.png" alt="TikTok 3C 达人营销数据分析总览" loading="lazy"></figure>
+        <div class="wnum">03</div>
+        <div class="wtags">达人 BD<b>✦</b>海外社媒<b>✦</b>2026.12</div>
+        <h3>TikTok 3C 达人营销数据分析</h3>
+        <p class="desc">以 Anker 为案例，把 30 位 3C 达人拆成粉丝量、互动率、受众地区与优先级四个维度，找出「小号高互动」的机会达人；附 6 个视图：总览、达人明细、数据透视表、VLOOKUP 查询器、案例拆解与达人合作 SOP。</p>
+        <div class="mrow">
+          <div class="m"><b>30</b><span>达人样本</span></div>
+          <div class="m"><b>43%</b><span>高优先级占比</span></div>
+          <div class="m"><b>4.8%</b><span>非品牌号均互动率</span></div>
         </div>
+        <span class="cta-b">打开项目
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h9M8 3.5 11.5 7 8 10.5" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+        </span>
       </a>
     </div>
 
-    <!-- 04–07 list -->
-    <div class="work-list">
-      <a class="work work-row reveal" href="https://zhangxinyu-2026.github.io/xhs-funnel-review/" target="_blank" rel="noopener">
-        <span class="wno">04</span>
-        <figure class="figure"><img src="assets/xhs.png" alt="小红书内容与私信转化复盘" loading="lazy"></figure>
-        <div class="wmain">
-          <div class="tags">内容运营<i>·</i>私信转化<i>·</i><em>2026.07–09</em></div>
-          <h3>小红书内容与私信转化复盘</h3>
-          <p class="desc">敏思悦动实习：2 个公考培训账号的 13 篇原创图文，把「阅读 → 互动 → 私信 → 留资 → 下载」五级链路逐篇拆开，带情景测算滑块：如果选题再对一点，留资会多多少。</p>
-          <div class="rinline">
-            <span><b>13 篇</b>原创图文</span>
-            <span><b>70 条</b>私信咨询</span>
-            <span><b>60.0%</b>私信留资率</span>
+    <!-- 04–07 -->
+    <div class="wlist">
+      <a class="work wsm c04 reveal" href="https://zhangxinyu-2026.github.io/xhs-funnel-review/" target="_blank" rel="noopener">
+        <span class="go" aria-hidden="true">↗</span>
+        <div class="top">
+          <figure class="pol-fig"><img src="assets/xhs.png" alt="小红书内容与私信转化复盘" loading="lazy"></figure>
+          <div>
+            <div class="wnum">04</div>
+            <div class="wtags">内容运营<b>✦</b>私信转化<b>✦</b>2026.07–09</div>
+            <h3>小红书内容与私信转化复盘</h3>
+            <p class="desc">敏思悦动实习：2 个公考培训账号的 13 篇原创图文，把「阅读 → 互动 → 私信 → 留资 → 下载」五级链路逐篇拆开，带情景测算滑块：如果选题再对一点，留资会多多少。</p>
           </div>
         </div>
-        <span class="go" aria-hidden="true">↗</span>
+        <div class="rinline"><span><b>13 篇</b>原创图文</span><span><b>70 条</b>私信咨询</span><span><b>60.0%</b>私信留资率</span></div>
       </a>
 
-      <a class="work work-row reveal" href="https://zhangxinyu-2026.github.io/summer-stall-review/" target="_blank" rel="noopener">
-        <span class="wno">05</span>
-        <figure class="figure"><img src="assets/stall.png" alt="暑期摆摊 30 天经营复盘" loading="lazy"></figure>
-        <div class="wmain">
-          <div class="tags">电商运营<i>·</i>选品分析<i>·</i><em>2024.07–08</em></div>
-          <h3>暑期摆摊 30 天经营复盘</h3>
-          <p class="desc">手串串珠、服装和家居小件，自己选品进货、自己守摊。逐日记录客流、成交、客单和毛利，再用 ABC 分级把 9 个 SKU 分成主力款、利润款和长尾款。</p>
-          <div class="rinline">
-            <span><b>800 单</b>单月成交</span>
-            <span><b>¥26,949</b>30 天营收</span>
-            <span><b>51.3%</b>综合毛利率</span>
+      <a class="work wsm c05 reveal" href="https://zhangxinyu-2026.github.io/summer-stall-review/" target="_blank" rel="noopener">
+        <span class="go" aria-hidden="true">↗</span>
+        <div class="top">
+          <figure class="pol-fig"><img src="assets/stall.png" alt="暑期摆摊 30 天经营复盘" loading="lazy"></figure>
+          <div>
+            <div class="wnum">05</div>
+            <div class="wtags">电商运营<b>✦</b>选品分析<b>✦</b>2024.07–08</div>
+            <h3>暑期摆摊 30 天经营复盘</h3>
+            <p class="desc">手串串珠、服装和家居小件，自己选品进货、自己守摊。逐日记录客流、成交、客单和毛利，再用 ABC 分级把 9 个 SKU 分成主力款、利润款和长尾款。</p>
           </div>
         </div>
-        <span class="go" aria-hidden="true">↗</span>
+        <div class="rinline"><span><b>800 单</b>单月成交</span><span><b>¥26,949</b>30 天营收</span><span><b>51.3%</b>综合毛利率</span></div>
       </a>
 
-      <a class="work work-row reveal" href="https://zhangxinyu-2026.github.io/memory-package-screening/" target="_blank" rel="noopener">
-        <span class="wno">06</span>
-        <figure class="figure"><img src="assets/memory.png" alt="「记忆包裹」社区老人认知筛查台账" loading="lazy"></figure>
-        <div class="wmain">
-          <div class="tags">公益项目<i>·</i>台账管理<i>·</i><em>2025.10–2026.05</em></div>
-          <h3>「记忆包裹」社区老人认知筛查台账</h3>
-          <p class="desc">韩红爱心慈善基金会项目：5 场社区筛查、48 位老人的量表得分、风险分级、年龄分布与转介跟进链放进一张台账，能按场次和社区筛，也能看哪类人群更该早点复查。</p>
-          <div class="rinline">
-            <span><b>5 场</b>社区筛查</span>
-            <span><b>48 人</b>建档老人</span>
-            <span><b>31.3%</b>需关注 / 转介</span>
+      <a class="work wsm c06 reveal" href="https://zhangxinyu-2026.github.io/memory-package-screening/" target="_blank" rel="noopener">
+        <span class="go" aria-hidden="true">↗</span>
+        <div class="top">
+          <figure class="pol-fig"><img src="assets/memory.png" alt="「记忆包裹」社区老人认知筛查台账" loading="lazy"></figure>
+          <div>
+            <div class="wnum">06</div>
+            <div class="wtags">公益项目<b>✦</b>台账管理<b>✦</b>2025.10–2026.05</div>
+            <h3>「记忆包裹」社区老人认知筛查台账</h3>
+            <p class="desc">韩红爱心慈善基金会项目：5 场社区筛查、48 位老人的量表得分、风险分级、年龄分布与转介跟进链放进一张台账，能按场次和社区筛，也能看哪类人群更该早点复查。</p>
           </div>
         </div>
-        <span class="go" aria-hidden="true">↗</span>
+        <div class="rinline"><span><b>5 场</b>社区筛查</span><span><b>48 人</b>建档老人</span><span><b>31.3%</b>需关注 / 转介</span></div>
       </a>
 
-      <a class="work work-row reveal" href="https://zhangxinyu-2026.github.io/youth-ledger-review/" target="_blank" rel="noopener">
-        <span class="wno">07</span>
-        <figure class="figure"><img src="assets/youth.png" alt="县域青年活动报名审核台账" loading="lazy"></figure>
-        <div class="wmain">
-          <div class="tags">政务实习<i>·</i>数据清洗<i>·</i><em>2025.07–08</em></div>
-          <h3>县域青年活动报名审核台账</h3>
-          <p class="desc">民乐县团委：212 份报名材料去重清洗后，做出一张 68 人的分级核查清单，按 5 类材料缺口逐人跟进，从确认 61 人到现场签到 56 人，整条链路都能在台账里追到人。</p>
-          <div class="rinline">
-            <span><b>212 → 56</b>材料 → 签到</span>
-            <span><b>89.7%</b>确认率</span>
-            <span><b>2.84 次</b>人均跟进</span>
+      <a class="work wsm c07 reveal" href="https://zhangxinyu-2026.github.io/youth-ledger-review/" target="_blank" rel="noopener">
+        <span class="go" aria-hidden="true">↗</span>
+        <div class="top">
+          <figure class="pol-fig"><img src="assets/youth.png" alt="县域青年活动报名审核台账" loading="lazy"></figure>
+          <div>
+            <div class="wnum">07</div>
+            <div class="wtags">政务实习<b>✦</b>数据清洗<b>✦</b>2025.07–08</div>
+            <h3>县域青年活动报名审核台账</h3>
+            <p class="desc">民乐县团委：212 份报名材料去重清洗后，做出一张 68 人的分级核查清单，按 5 类材料缺口逐人跟进，从确认 61 人到现场签到 56 人，整条链路都能在台账里追到人。</p>
           </div>
         </div>
-        <span class="go" aria-hidden="true">↗</span>
+        <div class="rinline"><span><b>212 → 56</b>材料 → 签到</span><span><b>89.7%</b>确认率</span><span><b>2.84 次</b>人均跟进</span></div>
       </a>
     </div>
   </div>
 </section>
 
-<section class="blk" id="methods">
+<section class="methods" id="methods">
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
-        <div class="sec-k"><em>02</em> Methods</div>
-        <h2>分析方法</h2>
+        <div class="kicker">不是写在简历上的词</div>
+        <h2><mark>12 种</mark>分析方法</h2>
       </div>
-      <p>这些方法不是写在简历上的词，而是每个项目页里真实跑起来的模块。</p>
+      <p>这些方法在每个项目页里真实跑起来，可以自己点、自己拉、自己算。</p>
+      <span class="badge">每个都能动手试</span>
     </div>
     <div class="mgrid reveal">
-      <div class="m-item"><span class="mno">01</span><div><h4>数据清洗与去重<em>Clean</em></h4><p>重复值标记、日期与手机号格式校验、下拉数据验证，把原始材料变成可统计的表。</p></div></div>
-      <div class="m-item"><span class="mno">02</span><div><h4>数据透视<em>Pivot</em></h4><p>切换行维度实时重算人数、确认率、签到率与均值，按乡镇、类别、缺口多维查看。</p></div></div>
-      <div class="m-item"><span class="mno">03</span><div><h4>VLOOKUP 匹配<em>Lookup</em></h4><p>TikTok 项目里做出可交互的查询器：输入达人 ID 或粉丝区间，返回分层与建议。</p></div></div>
-      <div class="m-item"><span class="mno">04</span><div><h4>漏斗与转化<em>Funnel</em></h4><p>把「阅读—互动—私信—留资—下载」拆成五级，算清每一步的流失率。</p></div></div>
-      <div class="m-item"><span class="mno">05</span><div><h4>情景测算<em>Scenario</em></h4><p>拉动关键变量，实时算留资与下载变化；经营复盘里看客流 × 转化对营收的弹性。</p></div></div>
-      <div class="m-item"><span class="mno">06</span><div><h4>ABC / 帕累托分级<em>ABC</em></h4><p>按营收贡献排序累计占比，把 SKU 分成 A 主力、B 利润、C 长尾三类。</p></div></div>
-      <div class="m-item"><span class="mno">07</span><div><h4>台账设计与分级<em>Ledger</em></h4><p>按缺口和紧急度做 A/B/C 分级清单，跟进次数、状态、分组逐人可追。</p></div></div>
-      <div class="m-item"><span class="mno">08</span><div><h4>可视化<em>SVG / Canvas</em></h4><p>不套模板，所有图表手写 SVG / Canvas：散点、折线、圆环、堆叠条、矩阵。</p></div></div>
-      <div class="m-item"><span class="mno">09</span><div><h4>规则匹配与分层<em>Rule</em></h4><p>把 42 条招聘岗位按届别、城市、职能和自身条件逐条打标，分成主投 / 可试 / 需补技能 / 不可投。</p></div></div>
-      <div class="m-item"><span class="mno">10</span><div><h4>创意评分卡<em>Creative</em></h4><p>6 维素材评分、权重可拖动并自动归一，环形总分与六维雷达图实时重算；原版和 2.0 同权重对比。</p></div></div>
-      <div class="m-item"><span class="mno">11</span><div><h4>逐秒拆解与分镜<em>Timeline</em></h4><p>30 秒 UGC 拆成 5 段，点时间轴切换；再把结构迁移成《万国觉醒》6 段分镜脚本，逐段看画面、字幕与设计意图。</p></div></div>
-      <div class="m-item"><span class="mno">12</span><div><h4>钩子测试台<em>A/B Test</em></h4><p>4 条 hook 在点击优先 / 转化优先 / 全球投放三种目标下重新加权排名；情景测算器按 CTR / CVR 提升算点击与转化。</p></div></div>
+      <div class="mtile"><div class="mno">01</div><h4>数据清洗与去重</h4><p>重复值标记、日期与手机号格式校验、下拉数据验证，把原始材料变成可统计的表。</p></div>
+      <div class="mtile"><div class="mno">02</div><h4>数据透视</h4><p>切换行维度实时重算人数、确认率、签到率与均值，按乡镇、类别、缺口多维查看。</p></div>
+      <div class="mtile"><div class="mno">03</div><h4>VLOOKUP 匹配</h4><p>输入达人 ID 或粉丝区间，返回分层与建议，做成可交互的查询器。</p></div>
+      <div class="mtile"><div class="mno">04</div><h4>漏斗与转化</h4><p>把「阅读—互动—私信—留资—下载」拆成五级，算清每一步的流失率。</p></div>
+      <div class="mtile"><div class="mno">05</div><h4>情景测算</h4><p>拉动关键变量，实时算留资与下载变化；经营复盘里看客流 × 转化对营收的弹性。</p></div>
+      <div class="mtile"><div class="mno">06</div><h4>ABC / 帕累托分级</h4><p>按营收贡献排序累计占比，把 SKU 分成 A 主力、B 利润、C 长尾三类。</p></div>
+      <div class="mtile"><div class="mno">07</div><h4>台账设计与分级</h4><p>按缺口和紧急度做 A/B/C 分级清单，跟进次数、状态、分组逐人可追。</p></div>
+      <div class="mtile"><div class="mno">08</div><h4>可视化</h4><p>不套模板，所有图表手写 SVG / Canvas：散点、折线、圆环、堆叠条、矩阵。</p></div>
+      <div class="mtile"><div class="mno">09</div><h4>规则匹配与分层</h4><p>把 42 条招聘岗位按届别、城市、职能和自身条件逐条打标：主投 / 可试 / 需补技能 / 不可投。</p></div>
+      <div class="mtile"><div class="mno">10</div><h4>创意评分卡</h4><p>6 维素材评分，权重可拖动并自动归一，环形总分与六维雷达图实时重算。</p></div>
+      <div class="mtile"><div class="mno">11</div><h4>逐秒拆解与分镜</h4><p>30 秒 UGC 拆成 5 段，点时间轴切换；再迁移成《万国觉醒》6 段分镜脚本。</p></div>
+      <div class="mtile"><div class="mno">12</div><h4>钩子测试台</h4><p>4 条 hook 在点击优先 / 转化优先 / 全球投放三种目标下重新加权排名。</p></div>
     </div>
   </div>
 </section>
 
-<section class="blk" id="about">
+<section class="about" id="about">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <div class="sec-k"><em>03</em> About</div>
-        <h2>关于</h2>
-      </div>
-    </div>
-    <div class="about">
+    <div class="inner">
       <div class="about-txt reveal">
-        <p>我是张芯语。东北师范大学思想政治教育专业 2024 级本科生，2028 届。做过新媒体运营实习、团委实习、公益筛查志愿者，也自己在暑假摆过摊。</p>
+        <div class="kicker">嗨，认识一下</div>
+        <h2><mark>关于</mark>我</h2>
+        <p class="lead">我是张芯语。东北师范大学思想政治教育专业 2024 级本科生，2028 届。</p>
+        <p>做过新媒体运营实习、团委实习、公益筛查志愿者，也自己在暑假摆过摊。</p>
         <p>比起只写「负责什么」，我更习惯把过程记录下来：每天卖了多少、哪篇笔记带来了私信、哪些人还差材料。这些习惯最后变成了这 7 个项目——每个都可以点开、筛选、自己算一遍。</p>
         <p>希望用这些作品说明一件事：数据不只是做表，而是用来做判断。</p>
+        <span class="talk">来找我聊呀 →</span>
       </div>
+
       <div class="contact reveal">
-        <dl>
-          <div class="crow"><dt>Email</dt><dd><a href="mailto:19990500112@163.com">19990500112@163.com</a></dd></div>
-          <div class="crow"><dt>GitHub</dt><dd><a href="https://github.com/zhangxinyu-2026" target="_blank" rel="noopener">github.com/zhangxinyu-2026 ↗</a></dd></div>
-          <div class="crow"><dt>学校</dt><dd>东北师范大学</dd></div>
-          <div class="crow"><dt>所在地</dt><dd>吉林 · 长春</dd></div>
-          <div class="crow"><dt>求职方向</dt><dd>内容运营 · 活动运营 · 达人 BD · 游戏发行</dd></div>
-        </dl>
+        <h3>联系方式</h3>
+        <div class="crow"><span>邮箱</span><a href="mailto:19990500112@163.com">19990500112@163.com</a></div>
+        <div class="crow"><span>GitHub</span><a href="https://github.com/zhangxinyu-2026" target="_blank" rel="noopener">github.com/zhangxinyu-2026 ↗</a></div>
+        <div class="crow"><span>学校</span><b>东北师范大学</b></div>
+        <div class="crow"><span>所在地</span><b>吉林 · 长春</b></div>
+        <div class="crow"><span>求职方向</span><b>内容运营 · 活动运营 · 达人 BD · 游戏发行</b></div>
       </div>
     </div>
   </div>
@@ -504,7 +595,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:fle
 <footer>
   <div class="wrap">
     <div class="fnote"><b>数据说明：</b>前 5 个项目的数据总量来自本人实习 / 实践的真实口径（例如 13 篇笔记、800 单成交、48 位筛查老人、68 人核查清单），逐条明细为脱敏重建；莉莉丝 42 个实习岗位项目为 2026-12-30 招聘官网公开列表的抓取，共 42 条，不含个人隐私信息；莉莉丝 SLG 创意实验室的样片与品类趋势来自公开案例与 AppGrowing 报告，评分、权重与情景测算为个人分析框架，不代表平台或莉莉丝官方数据。</div>
-    <div class="fcopy"><b>张芯语 · 作品集</b>© 2026 · Built with HTML / CSS / JavaScript</div>
+    <div class="fcopy"><b>张芯语 · 作品集</b>© 2026 · 用 HTML / CSS / JS 手写</div>
   </div>
 </footer>
 
@@ -514,7 +605,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:56px;align-items:fle
   if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return;}
   var io=new IntersectionObserver(function(entries){
     entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
-  },{rootMargin:'0px 0px -8% 0px',threshold:0.06});
+  },{rootMargin:'0px 0px -6% 0px',threshold:0.05});
   els.forEach(function(el){io.observe(el)});
   document.querySelectorAll('.nav-links a[href^="#"], .brand[href^="#"]').forEach(function(a){
     a.addEventListener('click',function(e){
